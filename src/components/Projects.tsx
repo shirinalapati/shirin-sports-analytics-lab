@@ -101,6 +101,21 @@ function ProjectRow({ project }: { project: Project }) {
           </a>
         </p>
       )}
+      {project.recognition && (
+        <div className="mt-4 max-w-xl border-l border-[var(--accent)] pl-4">
+          <p className="font-mono text-[10px] uppercase leading-relaxed tracking-[0.18em] text-[var(--accent)]">
+            {project.recognition.venue}
+          </p>
+          <p className="mt-1 text-sm font-medium leading-snug text-[var(--fg)]">
+            {project.recognition.status}
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">
+            {project.recognition.text.map((seg, i) =>
+              typeof seg === "string" ? seg : <em key={i}>{seg.em}</em>,
+            )}
+          </p>
+        </div>
+      )}
       {project.note && (
         <p className="mt-3 font-mono text-[11px] text-[var(--accent)]">{project.note}</p>
       )}

@@ -11,6 +11,12 @@ export type Project = {
   tags: string[];
   note?: string;
   paper?: { title: string; href: string };
+  /** short recognition shown under the paper link; `{ em }` segments render in italics */
+  recognition?: {
+    venue: string;
+    status: string;
+    text: (string | { em: string })[];
+  };
   href: string;
   hrefLabel: "live app" | "github";
 };
@@ -270,6 +276,17 @@ export const projects: Project[] = [
       title:
         "one metric, different jobs: target-specific feature admission for major league baseball player projection",
       href: "https://zenodo.org/records/22050908",
+    },
+    recognition: {
+      venue: "mit sloan sports analytics conference",
+      status: "invited to submit full research paper",
+      text: [
+        "following the review of my research abstract, i was invited to develop and submit a full paper based on projection signal lab. the paper, titled ",
+        {
+          em: "one metric, different jobs: target-specific feature admission for major league baseball player projection",
+        },
+        ", is currently in preparation.",
+      ],
     },
   },
   {
