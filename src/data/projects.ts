@@ -203,6 +203,25 @@ export const projects: Project[] = [
     hrefLabel: "live app",
   },
   {
+    slug: "international-scouting-strategy-lab",
+    title: "international scouting strategy lab",
+    dates: "nov 2026",
+    sport: "baseball",
+    featured: true,
+    blurb:
+      "where should baseball organizations invest their next scouting dollar?",
+    detail:
+      "an international baseball acquisition research and decision-support platform built on 10,817 international amateur signings recorded by mlb from 2015-16 to 2026 — a window chosen after a coverage audit showed earlier transaction records were incomplete and skewed toward future big leaguers. players are followed over equal windows, counted both ways around the cancelled 2020 season: 17–18% reached double-a and 4–5% the majors within seven seasons. reported bonuses track development steeply (15% to 49% reaching double-a within five playable seasons from $300k to $2m+), and publicly reported $300k+ deals took at least half of every period's bonus pools. ranked prospects, about 3% of signings, produced roughly 30% of their classes' mlb playing time: a high-yield minority, while most playing time came from players outside the public rankings. a scouting planner allocates scout-days across markets under explicit assumptions and shows which ones drive the answer, keeping public evidence and hypothetical inputs separate.",
+    tags: ["python", "react", "typescript", "mlb stats api", "optimization"],
+    href: "https://shirinalapati.github.io/International-Scouting-Strategy-Lab/",
+    hrefLabel: "live app",
+    paper: {
+      title:
+        "international scouting strategy lab: historical acquisition evidence and decision-making under uncertainty",
+      href: "https://github.com/shirinalapati/International-Scouting-Strategy-Lab/blob/main/reports/research_report.md",
+    },
+  },
+  {
     slug: "arsenal-forecasting",
     title: "arsenal forecasting",
     dates: "oct 2026",
