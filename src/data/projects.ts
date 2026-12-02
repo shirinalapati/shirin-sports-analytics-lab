@@ -222,6 +222,41 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "fantasy-projection-lab",
+    title: "fantasy projection lab",
+    dates: "nov – dec 2026",
+    sport: "baseball",
+    featured: true,
+    blurb:
+      "which baseball statistics actually improve next-season forecasts — and does that carry over to fantasy categories?",
+    detail:
+      "an interactive research app that builds on projection signal lab. it tests 163 public statistics in 208 statistic-and-target tests across six player-performance targets, then extends the same framework to four fantasy baseball categories: home runs, stolen bases, era, and whip. visitors can explore which statistics improved historical predictions, see player-specific examples, and compare forecasting approaches.",
+    tags: ["python", "react", "typescript", "statcast", "machine learning"],
+    note: "research manuscript submitted for review",
+    // Ready for later, once the author confirms it is compatible with anonymous review:
+    // recognition: {
+    //   venue: "mit sloan sports analytics conference 2027",
+    //   status: "full research paper submitted",
+    //   text: ["the full research paper based on fantasy projection lab was submitted to the 2027 research paper competition."],
+    // },
+    href: "https://app-fj9c.vercel.app/",
+    hrefLabel: "live app",
+  },
+  {
+    slug: "projection-signal-lab",
+    title: "projection signal lab",
+    dates: "2026",
+    sport: "baseball",
+    featured: true,
+    blurb:
+      "which baseball metrics predict next-season performance — and which are better used to explain it?",
+    detail:
+      "an expanding-window projection study across hitting, pitching, baserunning, defense, and overall value. each metric gets a verdict — projection, diagnostic, or insufficient evidence — based on out-of-time validation against strong baselines (age, playing time, multi-year history, park). includes metric passports, a reliability map, feature audits, and a full glossary. stuff+ scores come from arsenal intelligence and are tested for incremental fip forecast value.",
+    tags: ["react", "typescript", "python", "statcast"],
+    href: "https://future-predictor-green.vercel.app/",
+    hrefLabel: "live app",
+  },
+  {
     slug: "arsenal-forecasting",
     title: "arsenal forecasting",
     dates: "oct 2026",
@@ -277,36 +312,6 @@ export const projects: Project[] = [
     tags: ["python", "lightgbm", "fastapi", "statcast"],
     href: "https://pitchiq-live-production.up.railway.app/",
     hrefLabel: "live app",
-  },
-  {
-    slug: "projection-signal-lab",
-    title: "projection signal lab",
-    dates: "2026",
-    sport: "baseball",
-    featured: true,
-    blurb:
-      "which baseball metrics predict next-season performance — and which are better used to explain it?",
-    detail:
-      "an expanding-window projection study across hitting, pitching, baserunning, defense, and overall value. each metric gets a verdict — projection, diagnostic, or insufficient evidence — based on out-of-time validation against strong baselines (age, playing time, multi-year history, park). includes metric passports, a reliability map, feature audits, and a full glossary. stuff+ scores come from arsenal intelligence and are tested for incremental fip forecast value.",
-    tags: ["react", "typescript", "python", "statcast"],
-    href: "https://future-predictor-green.vercel.app/",
-    hrefLabel: "live app",
-    paper: {
-      title:
-        "one metric, different jobs: target-specific feature admission for major league baseball player projection",
-      href: "https://zenodo.org/records/22050908",
-    },
-    recognition: {
-      venue: "mit sloan sports analytics conference",
-      status: "invited to submit full research paper",
-      text: [
-        "following the review of my research abstract, i was invited to develop and submit a full paper based on projection signal lab. the paper, titled ",
-        {
-          em: "one metric, different jobs: target-specific feature admission for major league baseball player projection",
-        },
-        ", is currently in preparation.",
-      ],
-    },
   },
   {
     slug: "arsenal-intelligence",
