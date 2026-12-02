@@ -232,13 +232,11 @@ export const projects: Project[] = [
     detail:
       "an interactive research app that builds on projection signal lab. it tests 163 public statistics in 208 statistic-and-target tests across six player-performance targets, then extends the same framework to four fantasy baseball categories: home runs, stolen bases, era, and whip. visitors can explore which statistics improved historical predictions, see player-specific examples, and compare forecasting approaches.",
     tags: ["python", "react", "typescript", "statcast", "machine learning"],
-    note: "research manuscript submitted for review",
-    // Ready for later, once the author confirms it is compatible with anonymous review:
-    // recognition: {
-    //   venue: "mit sloan sports analytics conference 2027",
-    //   status: "full research paper submitted",
-    //   text: ["the full research paper based on fantasy projection lab was submitted to the 2027 research paper competition."],
-    // },
+    recognition: {
+      venue: "mit sloan sports analytics conference 2027",
+      status: "research abstract selected; invited to submit full paper",
+      text: ["full research manuscript submitted for review."],
+    },
     href: "https://app-fj9c.vercel.app/",
     hrefLabel: "live app",
   },
