@@ -215,6 +215,11 @@ export const projects: Project[] = [
     tags: ["python", "react", "typescript", "mlb stats api", "statcast"],
     href: "https://trade-deadline-decision-lab.vercel.app/",
     hrefLabel: "live app",
+    paper: {
+      title:
+        "trade deadline decision lab: evaluating the 2026 mlb deadline with deadline-day information",
+      href: "https://github.com/shirinalapati/Trade-Deadline-Decision-Lab/blob/main/report.md",
+    },
   },
   {
     slug: "international-scouting-strategy-lab",
