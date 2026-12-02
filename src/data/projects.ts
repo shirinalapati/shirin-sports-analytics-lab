@@ -203,6 +203,20 @@ export const projects: Project[] = [
     hrefLabel: "live app",
   },
   {
+    slug: "trade-deadline-decision-lab",
+    title: "trade deadline decision lab",
+    dates: "nov – dec 2026",
+    sport: "baseball",
+    featured: true,
+    blurb:
+      "which 2026 mlb trade-deadline deals made sense on deadline day?",
+    detail:
+      "evaluates 26 of the biggest trades at the august 3, 2026 deadline — all of mlb.com's top 25 deals plus one — using only what each club could know when it made the deal: pre-trade war stints, statcast before the trade date, standings entering the day, and prospect ranks published by deadline night. every side gets a market view (surplus value at the price of a win) and a context view (rest-of-season wins priced by the club's playoff leverage from a monte carlo simulation), and each trade shows the postseason-berth value at which it would break even instead of assuming one. the clearest calls: detroit's tarik skubal sale (+$104m, positive in all 22 single-assumption scenarios) and boston's adley rutschman purchase (−$77m, negative in all 22). 25 historical deadline trades from 2014–2023 supply analogs and an honest backtest, and the in-browser model recomputes every verdict as you change the assumptions.",
+    tags: ["python", "react", "typescript", "mlb stats api", "statcast"],
+    href: "https://trade-deadline-decision-lab.vercel.app/",
+    hrefLabel: "live app",
+  },
+  {
     slug: "international-scouting-strategy-lab",
     title: "international scouting strategy lab",
     dates: "nov 2026",
