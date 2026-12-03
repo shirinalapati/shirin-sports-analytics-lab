@@ -203,6 +203,24 @@ export const projects: Project[] = [
     hrefLabel: "live app",
   },
   {
+    slug: "mlb-strikeout-forecast-lab",
+    title: "mlb strikeout forecast lab",
+    dates: "dec 2026",
+    sport: "baseball",
+    featured: true,
+    blurb:
+      "how many strikeouts will each mlb pitcher record in 2027?",
+    detail:
+      "forecasts 2027 regular-season strikeouts for all 867 eligible pitchers (100+ career batters faced) as projected batters faced × projected strikeout rate, each with an 80% range. the 2026 forecasts were frozen before the season was scored: across 875 pitchers, the model missed by 25.2 strikeouts on average against 30.8 for repeating last season's total, 5.6 fewer per pitcher (95% ci 4.3–7.0), and its 80% ranges held 80.5% of actual totals. the gain comes from forecasting workload, mostly for pitchers who did not pitch in 2026; for those who did, the model was only 1.0 strikeout closer (95% ci −0.5 to 2.5). searchable 2027 projections that explain every excluded name, a 2026 accuracy view with the largest misses and per-pitcher drill-downs, and a six-screen presentation mode. built from the lahman database, the mlb stats api and the chadwick register.",
+    tags: ["python", "react", "typescript", "mlb stats api", "lahman"],
+    href: "https://mlb-strikeout-forecast-lab.vercel.app/",
+    hrefLabel: "live app",
+    paper: {
+      title: "forecasting 2027 mlb pitcher strikeouts",
+      href: "https://mlb-strikeout-forecast-lab.vercel.app/report.pdf",
+    },
+  },
+  {
     slug: "trade-deadline-decision-lab",
     title: "trade deadline decision lab",
     dates: "nov – dec 2026",
